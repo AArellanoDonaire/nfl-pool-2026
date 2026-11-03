@@ -1,15 +1,15 @@
 {
   "season": 2026,
-  "week": 7,
+  "week": 8,
   "max_points": 108,
   "players": {
     "alfredo": {
       "display_name": "Alfredo",
       "color": "#4900a3",
-      "total": 24,
+      "total": 29,
       "breakdown": {
-        "divisions": 12,
-        "playoffs": 12,
+        "divisions": 15,
+        "playoffs": 14,
         "conf_champions": 0,
         "sb_winner": 0,
         "awards": 0
@@ -45,18 +45,18 @@
               "CLE"
             ],
             "actual": [
-              "CLE",
               "PIT",
               "CIN",
+              "CLE",
               "BAL"
             ],
             "hits": [
               false,
-              false,
+              true,
               false,
               false
             ],
-            "points": 0
+            "points": 1
           },
           "AFC South": {
             "pick": [
@@ -67,17 +67,17 @@
             ],
             "actual": [
               "JAX",
-              "IND",
               "HOU",
+              "IND",
               "TEN"
             ],
             "hits": [
               false,
               false,
-              false,
+              true,
               true
             ],
-            "points": 1
+            "points": 2
           },
           "AFC West": {
             "pick": [
@@ -87,18 +87,18 @@
               "LV"
             ],
             "actual": [
-              "KC",
               "DEN",
+              "KC",
               "LV",
               "LAC"
             ],
             "hits": [
-              false,
+              true,
               false,
               false,
               false
             ],
-            "points": 0
+            "points": 3
           },
           "NFC East": {
             "pick": [
@@ -110,16 +110,16 @@
             "actual": [
               "NYG",
               "DAL",
-              "PHI",
-              "WSH"
+              "WSH",
+              "PHI"
             ],
             "hits": [
               false,
               false,
               false,
-              true
+              false
             ],
-            "points": 1
+            "points": 0
           },
           "NFC North": {
             "pick": [
@@ -151,17 +151,17 @@
             ],
             "actual": [
               "CAR",
-              "ATL",
               "TB",
+              "ATL",
               "NO"
             ],
             "hits": [
               false,
               false,
-              true,
+              false,
               false
             ],
-            "points": 1
+            "points": 0
           },
           "NFC West": {
             "pick": [
@@ -197,17 +197,18 @@
               "LAC"
             ],
             "actual": [
-              "KC",
               "BUF",
-              "CLE",
-              "JAX",
               "DEN",
               "PIT",
-              "CIN"
+              "JAX",
+              "KC",
+              "CIN",
+              "NE"
             ],
             "hits": [
               "DEN",
               "BUF",
+              "NE",
               "CIN"
             ]
           },
@@ -222,8 +223,8 @@
               "NYG"
             ],
             "actual": [
-              "MIN",
               "SF",
+              "MIN",
               "NYG",
               "CAR",
               "CHI",
@@ -315,9 +316,9 @@
     "felipe": {
       "display_name": "Felipe",
       "color": "#e30202",
-      "total": 22,
+      "total": 25,
       "breakdown": {
-        "divisions": 8,
+        "divisions": 11,
         "playoffs": 14,
         "conf_champions": 0,
         "sb_winner": 0,
@@ -354,18 +355,18 @@
               "CLE"
             ],
             "actual": [
-              "CLE",
               "PIT",
               "CIN",
+              "CLE",
               "BAL"
             ],
             "hits": [
               false,
-              false,
+              true,
               false,
               false
             ],
-            "points": 0
+            "points": 1
           },
           "AFC South": {
             "pick": [
@@ -376,8 +377,8 @@
             ],
             "actual": [
               "JAX",
-              "IND",
               "HOU",
+              "IND",
               "TEN"
             ],
             "hits": [
@@ -396,18 +397,18 @@
               "LV"
             ],
             "actual": [
-              "KC",
               "DEN",
+              "KC",
               "LV",
               "LAC"
             ],
             "hits": [
-              false,
-              false,
+              true,
+              true,
               false,
               false
             ],
-            "points": 0
+            "points": 4
           },
           "NFC East": {
             "pick": [
@@ -419,16 +420,16 @@
             "actual": [
               "NYG",
               "DAL",
-              "PHI",
-              "WSH"
+              "WSH",
+              "PHI"
             ],
             "hits": [
               false,
               false,
-              true,
-              true
+              false,
+              false
             ],
-            "points": 2
+            "points": 0
           },
           "NFC North": {
             "pick": [
@@ -460,8 +461,8 @@
             ],
             "actual": [
               "CAR",
-              "ATL",
               "TB",
+              "ATL",
               "NO"
             ],
             "hits": [
@@ -506,13 +507,13 @@
               "KC"
             ],
             "actual": [
-              "KC",
               "BUF",
-              "CLE",
-              "JAX",
               "DEN",
               "PIT",
-              "CIN"
+              "JAX",
+              "KC",
+              "CIN",
+              "NE"
             ],
             "hits": [
               "BUF",
@@ -532,8 +533,8 @@
               "DET"
             ],
             "actual": [
-              "MIN",
               "SF",
+              "MIN",
               "NYG",
               "CAR",
               "CHI",
@@ -626,9 +627,9 @@
   "current": {
     "division_leaders": {
       "AFC East": "BUF",
-      "AFC North": "CLE",
+      "AFC North": "PIT",
       "AFC South": "JAX",
-      "AFC West": "KC",
+      "AFC West": "DEN",
       "NFC East": "NYG",
       "NFC North": "MIN",
       "NFC South": "CAR",
@@ -642,28 +643,28 @@
         "MIA"
       ],
       "AFC North": [
-        "CLE",
         "PIT",
         "CIN",
+        "CLE",
         "BAL"
       ],
       "AFC South": [
         "JAX",
-        "IND",
         "HOU",
+        "IND",
         "TEN"
       ],
       "AFC West": [
-        "KC",
         "DEN",
+        "KC",
         "LV",
         "LAC"
       ],
       "NFC East": [
         "NYG",
         "DAL",
-        "PHI",
-        "WSH"
+        "WSH",
+        "PHI"
       ],
       "NFC North": [
         "MIN",
@@ -673,8 +674,8 @@
       ],
       "NFC South": [
         "CAR",
-        "ATL",
         "TB",
+        "ATL",
         "NO"
       ],
       "NFC West": [
@@ -686,17 +687,17 @@
     },
     "playoff_teams": {
       "AFC": [
-        "KC",
         "BUF",
-        "CLE",
-        "JAX",
         "DEN",
         "PIT",
-        "CIN"
+        "JAX",
+        "KC",
+        "CIN",
+        "NE"
       ],
       "NFC": [
-        "MIN",
         "SF",
+        "MIN",
         "NYG",
         "CAR",
         "CHI",
@@ -705,6 +706,6 @@
       ]
     }
   },
-  "computed_at": "2026-10-27T16:59:38+00:00",
-  "standings_fetched_at": "2026-10-27T16:59:38+00:00"
+  "computed_at": "2026-11-03T18:46:32+00:00",
+  "standings_fetched_at": "2026-11-03T18:46:32+00:00"
 }
