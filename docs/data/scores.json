@@ -1,15 +1,15 @@
 {
   "season": 2026,
-  "week": 13,
+  "week": 15,
   "max_points": 108,
   "players": {
     "alfredo": {
       "display_name": "Alfredo",
       "color": "#4900a3",
-      "total": 32,
+      "total": 30,
       "breakdown": {
         "divisions": 18,
-        "playoffs": 14,
+        "playoffs": 12,
         "conf_champions": 0,
         "sb_winner": 0,
         "awards": 0
@@ -45,15 +45,15 @@
               "CLE"
             ],
             "actual": [
-              "PIT",
               "CIN",
               "CLE",
+              "PIT",
               "BAL"
             ],
             "hits": [
               false,
-              true,
               false,
+              true,
               false
             ],
             "points": 1
@@ -200,15 +200,14 @@
               "BUF",
               "DEN",
               "JAX",
-              "PIT",
-              "KC",
               "CIN",
-              "NE"
+              "KC",
+              "CLE",
+              "PIT"
             ],
             "hits": [
               "DEN",
               "BUF",
-              "NE",
               "CIN"
             ]
           },
@@ -229,11 +228,11 @@
               "CAR",
               "DET",
               "MIN",
-              "GB"
+              "SEA"
             ],
             "hits": [
               "CHI",
-              "GB",
+              "SEA",
               "NYG"
             ]
           }
@@ -316,10 +315,10 @@
     "felipe": {
       "display_name": "Felipe",
       "color": "#e30202",
-      "total": 29,
+      "total": 31,
       "breakdown": {
         "divisions": 15,
-        "playoffs": 14,
+        "playoffs": 16,
         "conf_champions": 0,
         "sb_winner": 0,
         "awards": 0
@@ -355,15 +354,15 @@
               "CLE"
             ],
             "actual": [
-              "PIT",
               "CIN",
               "CLE",
+              "PIT",
               "BAL"
             ],
             "hits": [
               false,
-              true,
               false,
+              true,
               false
             ],
             "points": 1
@@ -510,10 +509,10 @@
               "BUF",
               "DEN",
               "JAX",
-              "PIT",
-              "KC",
               "CIN",
-              "NE"
+              "KC",
+              "CLE",
+              "PIT"
             ],
             "hits": [
               "BUF",
@@ -539,10 +538,11 @@
               "CAR",
               "DET",
               "MIN",
-              "GB"
+              "SEA"
             ],
             "hits": [
               "CHI",
+              "SEA",
               "NYG",
               "DET"
             ]
@@ -627,7 +627,7 @@
   "current": {
     "division_leaders": {
       "AFC East": "BUF",
-      "AFC North": "PIT",
+      "AFC North": "CIN",
       "AFC South": "JAX",
       "AFC West": "DEN",
       "NFC East": "NYG",
@@ -643,9 +643,9 @@
         "MIA"
       ],
       "AFC North": [
-        "PIT",
         "CIN",
         "CLE",
+        "PIT",
         "BAL"
       ],
       "AFC South": [
@@ -690,10 +690,10 @@
         "BUF",
         "DEN",
         "JAX",
-        "PIT",
-        "KC",
         "CIN",
-        "NE"
+        "KC",
+        "CLE",
+        "PIT"
       ],
       "NFC": [
         "SF",
@@ -702,10 +702,10 @@
         "CAR",
         "DET",
         "MIN",
-        "GB"
+        "SEA"
       ]
     }
   },
-  "computed_at": "2026-12-08T22:45:45+00:00",
-  "standings_fetched_at": "2026-12-08T22:45:45+00:00"
+  "computed_at": "2026-12-16T05:22:24+00:00",
+  "standings_fetched_at": "2026-12-16T05:22:24+00:00"
 }

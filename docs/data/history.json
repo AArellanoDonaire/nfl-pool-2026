@@ -1270,5 +1270,111 @@
         ]
       }
     }
+  },
+  {
+    "computed_at": "2026-12-16T05:22:24+00:00",
+    "week": 15,
+    "totals": {
+      "alfredo": 30,
+      "felipe": 31
+    },
+    "breakdown": {
+      "alfredo": {
+        "divisions": 18,
+        "playoffs": 12,
+        "conf_champions": 0,
+        "sb_winner": 0,
+        "awards": 0
+      },
+      "felipe": {
+        "divisions": 15,
+        "playoffs": 16,
+        "conf_champions": 0,
+        "sb_winner": 0,
+        "awards": 0
+      }
+    },
+    "current": {
+      "division_leaders": {
+        "AFC East": "BUF",
+        "AFC North": "CIN",
+        "AFC South": "JAX",
+        "AFC West": "DEN",
+        "NFC East": "NYG",
+        "NFC North": "CHI",
+        "NFC South": "CAR",
+        "NFC West": "SF"
+      },
+      "division_order": {
+        "AFC East": [
+          "BUF",
+          "NE",
+          "NYJ",
+          "MIA"
+        ],
+        "AFC North": [
+          "CIN",
+          "CLE",
+          "PIT",
+          "BAL"
+        ],
+        "AFC South": [
+          "JAX",
+          "HOU",
+          "IND",
+          "TEN"
+        ],
+        "AFC West": [
+          "DEN",
+          "KC",
+          "LV",
+          "LAC"
+        ],
+        "NFC East": [
+          "NYG",
+          "WSH",
+          "DAL",
+          "PHI"
+        ],
+        "NFC North": [
+          "CHI",
+          "DET",
+          "MIN",
+          "GB"
+        ],
+        "NFC South": [
+          "CAR",
+          "TB",
+          "ATL",
+          "NO"
+        ],
+        "NFC West": [
+          "SF",
+          "SEA",
+          "LAR",
+          "ARI"
+        ]
+      },
+      "playoff_teams": {
+        "AFC": [
+          "BUF",
+          "DEN",
+          "JAX",
+          "CIN",
+          "KC",
+          "CLE",
+          "PIT"
+        ],
+        "NFC": [
+          "SF",
+          "CHI",
+          "NYG",
+          "CAR",
+          "DET",
+          "MIN",
+          "SEA"
+        ]
+      }
+    }
   }
 ]
