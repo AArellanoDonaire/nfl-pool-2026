@@ -1272,22 +1272,22 @@
     }
   },
   {
-    "computed_at": "2026-12-16T05:22:24+00:00",
+    "computed_at": "2026-12-22T18:28:45+00:00",
     "week": 15,
     "totals": {
-      "alfredo": 30,
-      "felipe": 31
+      "alfredo": 31,
+      "felipe": 30
     },
     "breakdown": {
       "alfredo": {
-        "divisions": 18,
-        "playoffs": 12,
+        "divisions": 17,
+        "playoffs": 14,
         "conf_champions": 0,
         "sb_winner": 0,
         "awards": 0
       },
       "felipe": {
-        "divisions": 15,
+        "divisions": 14,
         "playoffs": 16,
         "conf_champions": 0,
         "sb_winner": 0,
@@ -1314,8 +1314,8 @@
         ],
         "AFC North": [
           "CIN",
-          "CLE",
           "PIT",
+          "CLE",
           "BAL"
         ],
         "AFC South": [
@@ -1362,8 +1362,8 @@
           "JAX",
           "CIN",
           "KC",
-          "CLE",
-          "PIT"
+          "PIT",
+          "NE"
         ],
         "NFC": [
           "SF",
