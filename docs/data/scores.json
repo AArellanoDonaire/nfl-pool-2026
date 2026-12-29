@@ -1,14 +1,14 @@
 {
   "season": 2026,
-  "week": 15,
+  "week": 16,
   "max_points": 108,
   "players": {
     "alfredo": {
       "display_name": "Alfredo",
       "color": "#4900a3",
-      "total": 31,
+      "total": 32,
       "breakdown": {
-        "divisions": 17,
+        "divisions": 18,
         "playoffs": 14,
         "conf_champions": 0,
         "sb_winner": 0,
@@ -152,16 +152,16 @@
             "actual": [
               "CAR",
               "TB",
-              "ATL",
-              "NO"
+              "NO",
+              "ATL"
             ],
             "hits": [
               false,
               false,
               false,
-              false
+              true
             ],
-            "points": 0
+            "points": 1
           },
           "NFC West": {
             "pick": [
@@ -225,8 +225,8 @@
             "actual": [
               "SF",
               "CHI",
-              "NYG",
               "CAR",
+              "NYG",
               "DET",
               "MIN",
               "SEA"
@@ -316,9 +316,9 @@
     "felipe": {
       "display_name": "Felipe",
       "color": "#e30202",
-      "total": 30,
+      "total": 32,
       "breakdown": {
-        "divisions": 14,
+        "divisions": 16,
         "playoffs": 16,
         "conf_champions": 0,
         "sb_winner": 0,
@@ -462,16 +462,16 @@
             "actual": [
               "CAR",
               "TB",
-              "ATL",
-              "NO"
+              "NO",
+              "ATL"
             ],
             "hits": [
               false,
               false,
-              false,
-              false
+              true,
+              true
             ],
-            "points": 0
+            "points": 2
           },
           "NFC West": {
             "pick": [
@@ -535,8 +535,8 @@
             "actual": [
               "SF",
               "CHI",
-              "NYG",
               "CAR",
+              "NYG",
               "DET",
               "MIN",
               "SEA"
@@ -676,8 +676,8 @@
       "NFC South": [
         "CAR",
         "TB",
-        "ATL",
-        "NO"
+        "NO",
+        "ATL"
       ],
       "NFC West": [
         "SF",
@@ -699,14 +699,14 @@
       "NFC": [
         "SF",
         "CHI",
-        "NYG",
         "CAR",
+        "NYG",
         "DET",
         "MIN",
         "SEA"
       ]
     }
   },
-  "computed_at": "2026-12-22T18:28:45+00:00",
-  "standings_fetched_at": "2026-12-22T18:28:45+00:00"
+  "computed_at": "2026-12-29T19:21:34+00:00",
+  "standings_fetched_at": "2026-12-29T19:21:34+00:00"
 }
